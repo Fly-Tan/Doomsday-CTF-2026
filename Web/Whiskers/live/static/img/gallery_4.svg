@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="240" viewBox="0 0 360 240">
+  <rect width="360" height="240" fill="#000000" stroke="#000000" stroke-width="6"/>
+  <circle cx="90" cy="110" r="46" fill="none" stroke="#000000" stroke-width="6"/>
+  <line x1="90" y1="64" x2="90" y2="156" stroke="#000000" stroke-width="4"/>
+  <line x1="44" y1="110" x2="136" y2="110" stroke="#000000" stroke-width="4"/>
+  <circle cx="90" cy="110" r="14" fill="#FFD964" stroke="#000000" stroke-width="4"/>
+  <text x="170" y="100" font-family="Arial, Helvetica, sans-serif" font-size="26" font-weight="bold" fill="#000000">Title Card</text>
+  <text x="170" y="132" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="bold" fill="#000000">WHISKERS STUDIOS</text>
+  <rect x="170" y="150" width="160" height="18" fill="#000000"/>
+  <rect x="170" y="178" width="110" height="14" fill="#FFD964" stroke="#000000" stroke-width="3"/>
+</svg>

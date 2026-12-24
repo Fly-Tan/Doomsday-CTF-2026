@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Portal &mdash; Access</title>
+  <link rel="preconnect" href="https://www.youtube.com">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <!-- Stage 1 hint (view-source): the archive index is sealed, not printed -->
+  <!-- archive_index (sealed): eAEHBw4XHBJBbBcGC1FOV10U -->
+  <header class="site-header">
+    <div class="brand"><span class="logo-reel"></span> Whiskers&nbsp;Studios</div>
+    <nav>
+      <a href="/">Home</a>
+      <a href="/episodes">Episodes</a>
+      <a href="/characters">Characters</a>
+      <a href="/gallery">Gallery</a>
+      <a href="/museum">Museum</a>
+      <a href="/timeline">Timeline</a>
+      <a href="/about">About</a>
+      <a href="/contact">Contact</a>
+      <form class="nav-search" action="/search" method="get">
+        <input type="text" name="q" placeholder="Search the archive...">
+        <button type="submit"><span class="magnifier"></span></button>
+      </form>
+    </nav>
+  </header>
+
+  <main class="container">
+    
+<div class="card" style="max-width:560px;margin:2rem auto">
+  <h1><span class="reel"></span> Employee Portal</h1>
+  <p class="muted">Staff access only. Complete the verification below.</p>
+
+  
+
+  <form action="/employee-2e77eca9" method="post" onsubmit="return computePow()">
+    <input type="hidden" name="cid" value="z52458o3p57hk8bn">
+    <input type="hidden" name="pow_nonce" value="096w1014d615">
+    <input type="hidden" name="pow_answer" id="pow_answer" value="">
+
+    <label>Access token (from the episode production notes)</label>
+    <input type="text" name="token" placeholder="EMP-ACCESS-TOKEN" style="width:100%;padding:.5rem;margin:.4rem 0">
+
+    <label>In what year did the character Whiskers first debut?</label>
+    <input type="text" name="lore" placeholder="answer" style="width:100%;padding:.5rem;margin:.4rem 0">
+
+    <div style="position:absolute;left:-9999px" aria-hidden="true">
+      <label>Company (leave blank)</label>
+      <input type="text" name="company" tabindex="-1" autocomplete="off">
+    </div>
+
+    <button class="btn" type="submit">Enter</button>
+  </form>
+
+  <p class="muted" style="margin-top:1rem">This portal requires a JavaScript-capable
+     browser and proof-of-work verification.</p>
+</div>
+
+<script>
+  // Proof-of-work: reproduce the server's djb2 over the nonce.
+  // A headless HTTP client that does not execute JS cannot compute this.
+  function pow(nonce){
+    let h = 5381;
+    for (let i = 0; i < nonce.length; i++){
+      h = ((h << 5) + h + nonce.charCodeAt(i)) >>> 0;
+    }
+    return h;
+  }
+  function computePow(){
+    var nonce = document.querySelector('input[name="pow_nonce"]').value;
+    document.getElementById('pow_answer').value = pow(nonce);
+    return true;
+  }
+</script>
+
+  </main>
+
+  <footer class="site-footer">
+    <p>Whiskers Studios &mdash; Celebrating a century of classic animation.</p>
+    <p class="muted">Digital Restoration Project &bull; All frames preserved with care.</p>
+  </footer>
+</body>
+</html>

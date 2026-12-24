@@ -1,0 +1,1189 @@
+{
+  "announcements": [
+    {
+      "body": "Dr. Doom has brought new gifts for those still struggling with the unsolved challenges.\n\nA little guidance has been granted. Check the updated **flag formats and hints** \u2014 perhaps the answers were closer than you thought.\n\nChoose wisely. Doom is watching. \ud83c\udf84\ud83d\udc51\n\n*Even Doom rewards those who persist.*",
+      "content": "Dr. Doom has brought new gifts for those still struggling with the unsolved challenges.\n\nA little guidance has been granted. Check the updated **flag formats and hints** \u2014 perhaps the answers were closer than you thought.\n\nChoose wisely. Doom is watching. \ud83c\udf84\ud83d\udc51\n\n*Even Doom rewards those who persist.*",
+      "createdAt": "2026-12-24T13:07:34Z",
+      "id": "dc44b0a3-69be-4f81-80a7-530fe310f38a",
+      "title": "\ud83c\udf81 A NEW GIFT FROM DOOM!",
+      "type": "toast"
+    },
+    {
+      "body": "His investigation has uncovered a few hidden clues. Need a little help? Hints are available for Moon is place now. Proceed with caution, Doom demands answers! \u26a1",
+      "content": "His investigation has uncovered a few hidden clues. Need a little help? Hints are available for Moon is place now. Proceed with caution, Doom demands answers! \u26a1",
+      "createdAt": "2026-12-23T13:29:14Z",
+      "id": "434e9c97-a06b-48c6-aa52-aa752302ef01",
+      "title": "\ud83d\ude80 DR. DOOM HAS LANDED ON THE MOON IN SEARCH OF WITCHES! \ud83c\udf19",
+      "type": "toast"
+    },
+    {
+      "body": "Participants are strictly prohibited from using AI tools, LLMs, autonomous agents, or AI-powered systems to analyze, solve, exploit, or generate solutions for CTF challenges.\n\nPermitted AI usage:\n\n- AI Chat may be used only for general cybersecurity methodologies, learning concepts, and reviewing your own work.\n\n- AI must not be used to analyze active challenge files, identify vulnerabilities, derive flags, generate exploits, or produce challenge-specific solutions.\n\nPermitted tools:\n\n- Conventional cybersecurity tools\n- Debuggers and disassemblers\n- Fuzzers\n- Manually developed scripts\n- Non-AI automation\n\nParticipants must independently solve all challenges. The organising committee reserves the right to request scripts, technical explanations, write-ups, or supporting evidence to verify independent work.\n\nViolations may result in disqualification.",
+      "content": "Participants are strictly prohibited from using AI tools, LLMs, autonomous agents, or AI-powered systems to analyze, solve, exploit, or generate solutions for CTF challenges.\n\nPermitted AI usage:\n\n- AI Chat may be used only for general cybersecurity methodologies, learning concepts, and reviewing your own work.\n\n- AI must not be used to analyze active challenge files, identify vulnerabilities, derive flags, generate exploits, or produce challenge-specific solutions.\n\nPermitted tools:\n\n- Conventional cybersecurity tools\n- Debuggers and disassemblers\n- Fuzzers\n- Manually developed scripts\n- Non-AI automation\n\nParticipants must independently solve all challenges. The organising committee reserves the right to request scripts, technical explanations, write-ups, or supporting evidence to verify independent work.\n\nViolations may result in disqualification.",
+      "createdAt": "2026-12-05T12:54:01Z",
+      "id": "29073ce6-d332-4d34-bba5-b9447b02e1b6",
+      "title": "AI Usage Policy \u2013 Important Clarification",
+      "type": "alert"
+    },
+    {
+      "body": "The Docker instance for the challenge Whiskers is working now, let's see who tops the leaderboard by solving this INSANE challenge.",
+      "content": "The Docker instance for the challenge Whiskers is working now, let's see who tops the leaderboard by solving this INSANE challenge.",
+      "createdAt": "2026-12-03T15:53:42Z",
+      "id": "37dce198-0859-4a70-8c41-e45dd8aafe15",
+      "title": "Docker Instances Fixed!!",
+      "type": "alert"
+    },
+    {
+      "body": "Wave came up without notice - WE ARE DOOMED",
+      "content": "Wave came up without notice - WE ARE DOOMED",
+      "createdAt": "2026-12-03T12:37:17Z",
+      "id": "c45f8f33-bf6c-456e-b196-1178278f918e",
+      "title": "SOME PORTAL OPENED NOW",
+      "type": "alert"
+    },
+    {
+      "body": "Done",
+      "content": "Done",
+      "createdAt": "2026-12-02T15:41:41Z",
+      "id": "74b381f8-51c8-4182-9904-ac05c113c532",
+      "title": "Working",
+      "type": "alert"
+    }
+  ],
+  "banner": "https://i.ibb.co/DgMS1BQL/Exo-Quest-Blackout-Doomsday-Protocol.png",
+  "challenges": [
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "b61d0127-e7e0-4d44-9b5f-f3844bd1c2d2",
+          "kind": "file",
+          "name": "message.zip",
+          "sha256": "d35eb3c59f5be22c9d110d836b13db03077e9d1710b066e13e424d5ca4a2a16b",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/3f701f66-b4bd-416a-bf2a-8a403bb16170/files/b61d0127-e7e0-4d44-9b5f-f3844bd1c2d2"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "During Operation Blackout, analysts intercepted an email exchanged between suspected NULLSHADE operatives.\nAt first glance, it appears to be nothing more than another poorly written spam message.\nBut intelligence suggests the email contains a hidden transmission.\n\n\"The message isn't encoded... or is it?\"",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "3f701f66-b4bd-416a-bf2a-8a403bb16170",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "email-not-encoded-3f701f",
+      "solveCount": 81,
+      "solved": true,
+      "tags": [],
+      "title": "Email not Encoded"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "bed082ff-5151-4db2-af42-9a51850a2d7d",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "d43a416e86489e03e920d02d9684e41b9658b1caaa1480da09f79b779b8dfa72",
+          "size": "2.0 MB",
+          "url": "/api/competitions/doomsday/challenges/297c67db-eb74-4f69-ab4f-63eefe4c1c7c/files/bed082ff-5151-4db2-af42-9a51850a2d7d"
+        }
+      ],
+      "author": "0xWhite",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "During the recovery of **Reality Fragment \u03a9**, investigators extracted a damaged photograph alongside fragments of browser history and archived online comments.\n\nIndividually, none of these artifacts reveal much. Together, however, they contain enough contextual information to pinpoint where the photograph was taken.\n\nCan you reconstruct the missing context and identify the location?\n\n## Flag Format\n\n```\nEXOQ{location_name}\n```",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "hints": [
+        {
+          "id": "68cf43c0-33a9-42e0-955f-566b9bdc20bb",
+          "order": 1,
+          "cost": 25,
+          "unlocked": false
+        }
+      ],
+      "id": "297c67db-eb74-4f69-ab4f-63eefe4c1c7c",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "fragment-297c67",
+      "solveCount": 52,
+      "solved": true,
+      "tags": [],
+      "title": "Fragment \u03a9"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "693b2202-0a1e-4a75-90fb-ff9c893acdb2",
+          "kind": "file",
+          "name": "signal.zip",
+          "sha256": "9dda8832a0ff86e40dca2a828923983faf51f9c7462f5a63d8a6fa7f088452bc",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/001b43c9-871d-4c3f-8314-c839f6d88523/files/693b2202-0a1e-4a75-90fb-ff9c893acdb2"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "A Signal appears unreadable, but analysts believe it has not been encrypted using SOME chucks of methods.\n\nDecode the transmission before the signal disappears",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "001b43c9-871d-4c3f-8314-c839f6d88523",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "distress-001b43",
+      "solveCount": 109,
+      "solved": true,
+      "tags": [],
+      "title": "Distress"
+    },
+    {
+      "active": true,
+      "author": "D@m0n",
+      "category": "Web",
+      "currentVersion": 1,
+      "description": "\"Every frame has a story. Some were never meant to be seen. A lost master reel holds the studio's most valuable animation, and a mysterious former employee left cryptic notes in the archive.\"\n\nFor nearly a century, Whiskers Studios has preserved one of the world's largest collections of classic cartoons. Recently, the studio launched a brand-new streaming platform to celebrate its digital restoration project.\n\nEverything appears normal - watch timeless episodes, browse production archives, and explore the history behind the studio's most beloved characters.\n\nHowever, shortly after the migration, several employees reported strange behavior. Internal pages disappeared, archived production notes began referencing unknown systems, and developers quietly removed all public access to the employee portal.\n\nManagement insists it's only a configuration mistake.\n\nOthers believe something much larger was left behind.",
+      "difficulty": "INSANE",
+      "difficultyLabel": "",
+      "hasInstance": true,
+      "id": "33e024dc-0100-49ed-abc8-03b73510dfc6",
+      "initialPoints": 1000,
+      "points": 540,
+      "scoringModel": "linear",
+      "slug": "whiskers-33e024",
+      "solveCount": 47,
+      "solved": true,
+      "tags": [],
+      "title": "Whiskers"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "4b192f1f-4759-4f9d-9dd1-7c67debe575f",
+          "kind": "file",
+          "name": "trail.jpg",
+          "sha256": "0645ac930072ee8d91ca0983bfa6e68fa3f2fb7da7f2a6c0ce204bf55990c32e",
+          "size": "2.9 MB",
+          "url": "/api/competitions/doomsday/challenges/6de7ca59-2b42-4c0d-af75-24ffb7648c1b/files/4b192f1f-4759-4f9d-9dd1-7c67debe575f"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "A Quiet road can still leave a trail behind.\n\nNothing seems unusual at first glance, but the file may contain more information than what is visible.\n\nInvestigate and uncover the hidden flag.",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "6de7ca59-2b42-4c0d-af75-24ffb7648c1b",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "trail-6de7ca",
+      "solveCount": 68,
+      "solved": true,
+      "tags": [],
+      "title": "Trail"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "603740b0-d6a7-4158-862b-610880f4ff02",
+          "kind": "file",
+          "name": "glitch.png",
+          "sha256": "bb7181e157c785320b621933558378cf6a2aed8dbcb1157bed8ea93335c11f37",
+          "size": "3.5 MB",
+          "url": "/api/competitions/doomsday/challenges/1f8fc2d9-b91e-429f-8824-72ceb87f34ec/files/603740b0-d6a7-4158-862b-610880f4ff02"
+        }
+      ],
+      "author": "Dark",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "## Backstory\n\n\u201cWhat is real? How do you define real?\u201d\n\nA transmission has surfaced from a version of the Matrix that was never supposed to exist.\n\nThe intercepted artifact appears ordinary \u2014 a piece of synthetic imagery drifting through the system like millions of others. Yet something about it is wrong.\n\nIts structure is valid.\nIts corruption is deliberate.\nIts reality is incomplete.\n\nThe machines attempted to reconstruct the artifact, but what returned was not the original.\n\nFragments from neighboring realities had crossed over.\n\nEach universe remembers a different version of the truth. What exists in one reality disappears in another. Patterns emerge where randomness should exist, while seemingly insignificant variations refuse to behave naturally.\n\nThe Architect called it noise.\n\nThe Oracle disagreed.\n\n\u201cYou\u2019ve already seen the answer. You just don\u2019t know what you were looking at.\u201d\n\nThere is no obvious payload.\nNo familiar trail to follow.\nNo single reality contains everything you need.\n\nSomewhere between the layers of the Matrix, the original message still exists \u2014 fractured, displaced, but recoverable.\n\nFind the realities that do not belong.\n\nUnderstand what changed between them.\n\nReconstruct what the Matrix tried to forget.\n\nThe truth was never hidden.\n\nIt was divided.\n\n**flag format** :\n`EXOQ{matrix_row_crc_plane}`",
+      "difficulty": "INSANE",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "hints": [
+        {
+          "id": "383f6896-c23e-4698-bea3-559ed55dd44c",
+          "order": 1,
+          "cost": 50,
+          "unlocked": true,
+          "text": "The image is not broken by accident. Sometimes, corruption is another form of information."
+        },
+        {
+          "id": "07b97e7e-ccba-46ca-88e9-7b514b5e74cf",
+          "order": 2,
+          "cost": 100,
+          "unlocked": true,
+          "text": "Not every bit carries equal meaning & every color channel has purpose"
+        },
+        {
+          "id": "4567e0f7-84c3-4300-b15a-8fcee8d2100a",
+          "order": 3,
+          "cost": 150,
+          "unlocked": true,
+          "text": "The recovered stream is not the final evidence & Don't overlook deleted"
+        }
+      ],
+      "id": "1f8fc2d9-b91e-429f-8824-72ceb87f34ec",
+      "initialPoints": 1000,
+      "points": 910,
+      "scoringModel": "linear",
+      "slug": "the-gitch-between-worlds-1f8fc2",
+      "solveCount": 10,
+      "solved": false,
+      "tags": [],
+      "title": "The Gitch Between Worlds"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "2a646b30-b9e8-4ee7-a231-f9f0d08aada5",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "b01a70ebb886d6b40fe5c88792dbbae8a17f24dc5727836596302b7b60e6d013",
+          "size": "3 KB",
+          "url": "/api/competitions/doomsday/challenges/1fb33ee1-ff24-499a-9cd6-73efab22ab93/files/2a646b30-b9e8-4ee7-a231-f9f0d08aada5"
+        }
+      ],
+      "author": "Spirit",
+      "category": "Reverse",
+      "currentVersion": 1,
+      "description": "The Omnitrix security protocol is corrupted. Master Control is locked, and Doomsday is approaching.\n\nExploit the glitch, bypass Azmuth's defenses, and unlock **Alien X** before it's too late.\n\n**The universe is running out of time.**",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "1fb33ee1-ff24-499a-9cd6-73efab22ab93",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "omnitrix-glitch-1fb33e",
+      "solveCount": 68,
+      "solved": true,
+      "tags": [],
+      "title": "Omnitrix Glitch"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "ad26be90-e30f-4898-912b-e177a700def3",
+          "kind": "file",
+          "name": "view.jpeg",
+          "sha256": "7afbba97ed4fa5676349e7e23e95ca6b2309535136b52d2b1992fd10b76a2009",
+          "size": "70 KB",
+          "url": "/api/competitions/doomsday/challenges/179cd234-f73a-4e6f-af61-8cf2616c8465/files/ad26be90-e30f-4898-912b-e177a700def3"
+        }
+      ],
+      "author": "Starlight",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "The skyline belongs to a district built for ideas rather than homes.\nGlass towers dominate where engineers gather after sunrise.\n\nTwo mechanical giants quietly reshape the horizon.\nThey stand unfinished, yet reveal the pace of development.\n\nThe fading light points west.\nUse the direction of the sunset to eliminate impossible cities.\n\nOne illuminated landmark in the distance has a distinctive lighting pattern.\nIt can be matched with publicly available photographs.\n\nThe Photo was captured from within a neighboring office building.\nDetermine the exact building where the photographer stood.\n\nFLAG FORMAT\n```\nEXOQ{<CITY>_<BUILDING_NAME>}\n```",
+      "difficulty": "HARD",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "179cd234-f73a-4e6f-af61-8cf2616c8465",
+      "initialPoints": 750,
+      "points": 560,
+      "scoringModel": "linear",
+      "slug": "twilight-view-179cd2",
+      "solveCount": 20,
+      "solved": false,
+      "tags": [],
+      "title": "Twilight View"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "48a3104c-ca91-4b4f-8f70-654c0399d3fb",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "f52f6355002bf62375fb17d955891ef2420e37e1430de1a47aff3d35bca4c720",
+          "size": "10 KB",
+          "url": "/api/competitions/doomsday/challenges/b786f408-1c2a-4dcc-afe1-dd884fd4d22c/files/48a3104c-ca91-4b4f-8f70-654c0399d3fb"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "Deep within Wakanda, an ancient secret was entrusted to the Black Panther. A secret powerful enough to change the fate of the multiverse.\n\nBut the knowledge was never meant to be understood by everyone. Its words were concealed behind an ancient encryption, known only to those worthy of the Panther's legacy.\n\nNow, with the world on the edge of destruction, the secret must be uncovered.\n\n\"Wakanda will not fall. Not while its secrets remain protected.\"\n\nThe truth is hidden in the cipher. Can you uncover it?",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "b786f408-1c2a-4dcc-afe1-dd884fd4d22c",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "t-challa-s-words-b786f4",
+      "solveCount": 82,
+      "solved": true,
+      "tags": [],
+      "title": "T'Challa's Words"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "e8722ae2-e643-4aa5-9dbb-9eee15e01a17",
+          "kind": "file",
+          "name": "Arc Reactor.zip",
+          "sha256": "95ffb62758e8f368c06f38785dad3c42a210a4c129a4292305debcf06f20c1f1",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/984d0e48-c013-488e-948a-0c70294b64c8/files/e8722ae2-e643-4aa5-9dbb-9eee15e01a17"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "Tony Stark's orbital defense satellite (`VERONICA-09`) signs its suit-diagnostic heartbeats using an internal elliptic-curve sealing service before locking the Mark LXXXV override vault. Two consecutive signed telemetry heartbeats were recovered from a damaged JARVIS buffer alongside the encrypted vault payload. Recover the sealing key and extract the vault override.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "984d0e48-c013-488e-948a-0c70294b64c8",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "arc-reactor-s-broken-seal-984d0e",
+      "solveCount": 68,
+      "solved": true,
+      "tags": [],
+      "title": "Arc Reactor's Broken Seal"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "5133e367-57db-4e24-8f34-25abe2303479",
+          "kind": "file",
+          "name": "uplink.zip",
+          "sha256": "142f9d57748457aad419fa8a6b113c04e364993de4cdc11e689d144280abbcf8",
+          "size": "3 KB",
+          "url": "/api/competitions/doomsday/challenges/1e09a1fa-f99c-4bcf-9a8c-0ca8eda53325/files/5133e367-57db-4e24-8f34-25abe2303479"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "Before Peter Parker's E.D.I.T.H. tactical glasses lost connection during a Midtown rooftop intercept, a local packet tap captured routine Stark-net telemetry alongside anomalous outbound traffic. Analyze the packet capture and recover the exfiltrated payload.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "1e09a1fa-f99c-4bcf-9a8c-0ca8eda53325",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "arachnid-uplink-1e09a1",
+      "solveCount": 55,
+      "solved": true,
+      "tags": [],
+      "title": "Arachnid Uplink"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "42e09897-9b8d-45e3-88ac-caeb902e0133",
+          "kind": "file",
+          "name": "strange.zip",
+          "sha256": "02130175daedd9079f9622a0a58a920195655d62f6f3dbb6cf6511f8f234b7f2",
+          "size": "244 KB",
+          "url": "/api/competitions/doomsday/challenges/d8f98771-b89d-41c9-9b37-b51ffe416f71/files/42e09897-9b8d-45e3-88ac-caeb902e0133"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Misc",
+      "currentVersion": 1,
+      "description": "During a breach of the Sanctum Sanctorum's astral ward, Doctor Strange recorded a brief dimensional static burst before the portal collapsed. Sorcerers suspect the recording conceals both an audible keying sequence and a hidden bitstream beneath the noise floor.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "d8f98771-b89d-41c9-9b37-b51ffe416f71",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "resonance-of-kamar-taj-d8f987",
+      "solveCount": 49,
+      "solved": true,
+      "tags": [],
+      "title": "Resonance of Kamar-Taj"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "e1cce51a-8a75-42ca-acb4-89fb4c31ff76",
+          "kind": "file",
+          "name": "scott.zip",
+          "sha256": "914d9ab1decaa1859f6afddc1c1273c21c1f7d1cbaf03fb497fcc583de5e8176",
+          "size": "556 B",
+          "url": "/api/competitions/doomsday/challenges/d6f38ee3-46b2-48e8-ba9f-2728935e4516/files/e1cce51a-8a75-42ca-acb4-89fb4c31ff76"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Misc",
+      "currentVersion": 1,
+      "description": "",
+      "difficulty": "HARD",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "d6f38ee3-46b2-48e8-ba9f-2728935e4516",
+      "initialPoints": 750,
+      "points": 170,
+      "scoringModel": "linear",
+      "slug": "optic-furyyy-d6f38e",
+      "solveCount": 59,
+      "solved": true,
+      "tags": [],
+      "title": "Optic furyyy"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "e295851f-307d-46e9-844d-a92cdac57cf7",
+          "kind": "file",
+          "name": "Gamma.zip",
+          "sha256": "07a05863e201a889f34a71b28ffbe65d4f57e2c06b8e94f7852420fceefd9222",
+          "size": "2 KB",
+          "url": "/api/competitions/doomsday/challenges/c27f9736-c224-420f-805e-58453005b268/files/e295851f-307d-46e9-844d-a92cdac57cf7"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "Before going off-grid, an anonymous researcher known as `gamma_0x` left behind a seized camera snapshot, a cached research-board export, a DNS zone snapshot, and a leaked repository patch. Correlate the digital footprints to uncover their real handle and unlock the archived containment secret.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "c27f9736-c224-420f-805e-58453005b268",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "the-gamma-alibi-c27f97",
+      "solveCount": 51,
+      "solved": true,
+      "tags": [],
+      "title": "The Gamma Alibi"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "aa94c189-1fa4-42fa-9797-0db8cadea264",
+          "kind": "link",
+          "name": "Live Game",
+          "url": "https://hollow-knight-psi.vercel.app/"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Web",
+      "currentVersion": 1,
+      "description": "Welcome, Knight.\n\nA mysterious darkness has consumed the kingdom. Ancient paths are sealed, dangerous creatures roam the forgotten halls, and a powerful Radiance awaits in the depths of the Void.\n\nYour mission is to explore the forgotten kingdom, overcome its challenges, and defeat the final boss.\n\nBut victory requires more than simply surviving. Master your abilities, discover hidden paths, and prove yourself worthy of the title of Knight.\n\nCan you reach the end and uncover the secret hidden within the Void?\n\n**Your journey begins now.**",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "8938c02d-fa56-472e-b5da-eb77495fc6be",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "hollow-knights-8938c0",
+      "solveCount": 60,
+      "solved": true,
+      "tags": [],
+      "title": "Hollow Knights"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "497341e2-5b8f-41e7-bc7f-850a094516f4",
+          "kind": "file",
+          "name": "Chall.zip",
+          "sha256": "0980616ebff8b007616b4335ded44a200b65fcb2bc13de78f4d7fffd1ce3283e",
+          "size": "603 KB",
+          "url": "/api/competitions/doomsday/challenges/10df0d6d-ca87-46be-9108-1a7929cdc451/files/497341e2-5b8f-41e7-bc7f-850a094516f4"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "It looks like an ordinary retro lego scene but every lego may contain a piece of hidden intelligence.\n\nCan you find the hidden transmission?",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "10df0d6d-ca87-46be-9108-1a7929cdc451",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "pixel-s-seen-10df0d",
+      "solveCount": 47,
+      "solved": true,
+      "tags": [],
+      "title": "Pixel's Seen"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "b1b74235-031a-4c29-8e36-53ee4fa95d1b",
+          "kind": "file",
+          "name": "1899.jpg",
+          "sha256": "9e51f4f89b0eb45ff4a2f2d229352e79c68a18045ff0a8e04eff06103cc9126e",
+          "size": "803 KB",
+          "url": "/api/competitions/doomsday/challenges/fd680039-5b2f-43d4-8746-9516cf679c8d/files/b1b74235-031a-4c29-8e36-53ee4fa95d1b"
+        }
+      ],
+      "author": "0xWhite",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "A forgotten settlement in the world of GANGS holds a dark secret from the past.\n\nCan you uncover the truth hidden in 1899?\n\nFlag format :\n```\nEXOQ{<location>_<DDMMYYYY>}\n```\n",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "fd680039-5b2f-43d4-8746-9516cf679c8d",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "1899-fd6800",
+      "solveCount": 66,
+      "solved": true,
+      "tags": [],
+      "title": "1899"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "4621db13-d974-4476-9c1b-4154334140c6",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "6b855fa78c4662a69426e56a354867109ebede2f276626b47667af3d3d115e62",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/1b5d6a17-4d92-4f20-8d6b-e161aea336f7/files/4621db13-d974-4476-9c1b-4154334140c6"
+        }
+      ],
+      "author": "Dark",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "Reality has fractured, and the secrets holding the dimensions together have been scattered across three cryptographic barriers.\n\nAn encrypted payload guards the entrance to a hidden dimension. A mysterious mathematical relationship conceals the next piece of the puzzle, while a sequence-dependent cipher protects the final secret.\n\nEach layer holds a fragment of the truth. Unlock the connections, unravel the mathematics, and recover the Dimension Key.\n\n**Three barriers. One hidden truth. Can you restore the multiverse?**",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "1b5d6a17-4d92-4f20-8d6b-e161aea336f7",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "the-dimension-key-1b5d6a",
+      "solveCount": 59,
+      "solved": true,
+      "tags": [],
+      "title": "The Dimension Key"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "e91196d9-caf1-469d-9f73-c035bbc8d1c3",
+          "kind": "file",
+          "name": "IronLoom.zip",
+          "sha256": "77d573ce321187eae974185e28851bba04ad6d248d578ba7ded2179d1dac6a84",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/fd2699bd-569e-4fd4-877a-2f63742c3059/files/e91196d9-caf1-469d-9f73-c035bbc8d1c3"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Reverse",
+      "currentVersion": 1,
+      "description": "Beneath Castle Doom during the Doomsday incursion, Victor von Doom's temporal-anchor engine (`loom.wasm`) and launch harness (`harness.js`) gate the multiverse-collapse override behind a stripped WebAssembly verification core. Recover the 30-character override key that halts the Latverian loom.\n",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "fd2699bd-569e-4fd4-877a-2f63742c3059",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "iron-loom-fd2699",
+      "solveCount": 50,
+      "solved": true,
+      "tags": [],
+      "title": "Iron Loom"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "df24f551-b596-4076-979e-1d204b4e06e8",
+          "kind": "file",
+          "name": "Pier19.zip",
+          "sha256": "9ad7ca1959fdbc72a8737f6458339eb99c8e7784bc6088108f38ff67e2e4390c",
+          "size": "3 KB",
+          "url": "/api/competitions/doomsday/challenges/3cfb71c5-fc64-4e74-8b15-1b01166cee81/files/df24f551-b596-4076-979e-1d204b4e06e8"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "Before Doomsday's first incursion hit Europe, Sam Wilson's Redwing recon unit flagged a Latverian-bound freighter slipping out of Rotterdam Pier 19 under typosquatted infrastructure and a sealed dispatch manifest. Correlate the harbor camera capture, AIS position logs, Certificate Transparency records, mail headers, and deleted sealing patch to unmask the vessel's operator and decrypt the manifest.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "3cfb71c5-fc64-4e74-8b15-1b01166cee81",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "pier-19-ghost-3cfb71",
+      "solveCount": 47,
+      "solved": true,
+      "tags": [],
+      "title": "Pier 19 Ghost"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "a6ec1222-47ad-4a29-827a-428333ca52c2",
+          "kind": "file",
+          "name": "Prism.zip",
+          "sha256": "7e1f6445ab64267317ab1b26e4cdaf84fdf521341c6bd5be9d1f9856a16d4a6e",
+          "size": "6 KB",
+          "url": "/api/competitions/doomsday/challenges/7ccd1e95-f2d7-4fe2-a0f6-27700d26e239/files/a6ec1222-47ad-4a29-827a-428333ca52c2"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Misc",
+      "currentVersion": 1,
+      "description": "When Latverian orbital jammers struck Birnin Zana's Kimoyo defense grid during Doomsday, Shuri's optical relay salvaged a single 128x128 RGB calibration frame (`prism_frame.png`), a 32-byte vibranium-ciphered payload (`tape.bin`), and its receiver module (`telemetry_rx.js`) before the spatial shear compensator failed across all three color planes. Reconstruct the unscrambled calibration channels and decode the telemetry payload.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "7ccd1e95-f2d7-4fe2-a0f6-27700d26e239",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "prism-collapse-7ccd1e",
+      "solveCount": 44,
+      "solved": true,
+      "tags": [],
+      "title": "Prism Collapse"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "e9e512b0-cd83-4fda-a2bd-12a5c026746f",
+          "kind": "file",
+          "name": "SABER.zip",
+          "sha256": "560c8c5eb4e4df926c0ac1b301d6cf5f4d729220b3544fd73cd77df667ebc9c0",
+          "size": "3 KB",
+          "url": "/api/competitions/doomsday/challenges/66707292-1c82-4eee-aeef-4c96291ccfda/files/e9e512b0-cd83-4fda-a2bd-12a5c026746f"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "As a Doomsday incursion tears across upper orbit, Carol Danvers's S.A.B.E.R. space station signs 20 consecutive quantum-beacon telemetry frames using `telemetry_signer.js`, appending a masked 20-bit diagnostic tag to every frame before sealing the evacuation vault. Unmask the diagnostic telemetry, recover the private signing key, and decrypt the vault.",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "66707292-1c82-4eee-aeef-4c96291ccfda",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "shattered-beacon-667072",
+      "solveCount": 36,
+      "solved": true,
+      "tags": [],
+      "title": "Shattered Beacon"
+    },
+    {
+      "active": true,
+      "author": "D@m0n",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "On July 20, 1969, humanity took its first steps beyond Earth. But behind that giant leap was a web of brilliant minds, hidden codes, and secret missions that never made the headlines.\n\nBuried in the archives of Apollo-era engineering lies a forgotten signal - a call sign, a craft, and a simulated journey that paved the way for the Moon landing.\n\nYour mission: trace the shadows of the space race. Reconstruct the timeline, decode the identifiers, and uncover the hidden message left by those who aimed for the Moon long before the world was watching.\n\n## FLAG FORMAT\n```\nEXOQ{alarm_release_component_project_year}\n```",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "hints": [
+        {
+          "id": "3f97018a-2af5-4c11-b480-2f62884f48c5",
+          "order": 1,
+          "cost": 25,
+          "unlocked": true,
+          "text": "A historic software alarm interrupted humanity's first Moon landing"
+        },
+        {
+          "id": "4208d68e-fedf-4a46-b595-55c0e50021ce",
+          "order": 2,
+          "cost": 50,
+          "unlocked": true,
+          "text": "The project's history goes back to the end of the 20th century"
+        },
+        {
+          "id": "afedbbbf-9a7a-4646-9e92-b9d020cf3765",
+          "order": 3,
+          "cost": 75,
+          "unlocked": true,
+          "text": "The four-digit alarm code holds the first piece of the puzzle"
+        }
+      ],
+      "id": "29805376-7cce-46b7-89eb-6aac6a83a7dc",
+      "initialPoints": 500,
+      "points": 500,
+      "scoringModel": "linear",
+      "slug": "moon-is-place-298053",
+      "solveCount": 0,
+      "solved": false,
+      "tags": [],
+      "title": "Moon is Place"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "ef0b2b25-b108-4a1e-b6a4-743391d4a282",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "81e0b3a353d8a3a444e46b9f6a762f7b9d62e82829d78abb560fa0889ee92655",
+          "size": "774 B",
+          "url": "/api/competitions/doomsday/challenges/83b2e381-5df2-415e-b706-42b50281e506/files/ef0b2b25-b108-4a1e-b6a4-743391d4a282"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "The Doom Bots security network was supposed to be unbreakable. Two autonomous relay bots initialized their cryptographic keys right after a sudden power reset, before their hardware entropy pools finished seeding.\n\nWe intercepted an encrypted transmission intended for Bot along with the network's public key registry.\n\nRecover the original message and uncover what the bots were hiding.\n",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "83b2e381-5df2-415e-b706-42b50281e506",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "broken-bots-83b2e3",
+      "solveCount": 54,
+      "solved": true,
+      "tags": [],
+      "title": "Broken Bots"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "219e8cb2-f1f3-4be4-a5ea-b6a2f5153a96",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "0cc44133875780fb863d9bbf9b11f22fbeba1efa5b8138a158dda19f43bbec92",
+          "size": "5.5 MB",
+          "url": "/api/competitions/doomsday/challenges/d2160e80-6128-4b64-b8d4-8ed822853dce/files/219e8cb2-f1f3-4be4-a5ea-b6a2f5153a96"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Reverse",
+      "currentVersion": 1,
+      "description": "Before the collapse, there was **My Space**\u2014a relic of the old web, long abandoned when the world went dark.\n\nMost of its archives were wiped out.\n\nBut one Doomsday node survived. A green-lit terminal disguised as a forgotten login app, still guarding a final transmission behind its access code.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "d2160e80-6128-4b64-b8d4-8ed822853dce",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "space-of-none-d2160e",
+      "solveCount": 48,
+      "solved": true,
+      "tags": [],
+      "title": "Space of None"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "7191c44e-1fd1-42cb-aeac-a40528fc536c",
+          "kind": "file",
+          "name": "Bifrost.zip",
+          "sha256": "b2ce20deac43bc67363e075e2b66d6b18210fca1cf82b065f199c186bdcd654a",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/de7a33ad-ece5-4333-aabc-1cb6bca89bd4/files/7191c44e-1fd1-42cb-aeac-a40528fc536c"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Reverse",
+      "currentVersion": 1,
+      "description": "As Doomsday fractures the Nine Realms, Thor's Bifrost bridge core (`bifrost.wasm`) and gate launcher (`gate.js`) locked the Asgardian evacuation tether behind a two-stage runic WebAssembly engine. Recover the runic override key that reopens the Bifrost.\n",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "de7a33ad-ece5-4333-aabc-1cb6bca89bd4",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "bifrost-s-runic-lock-de7a33",
+      "solveCount": 48,
+      "solved": true,
+      "tags": [],
+      "title": "Bifrost's Runic Lock"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "d4b0d780-e2fc-4469-901d-7db912485b45",
+          "kind": "file",
+          "name": "TVA.zip",
+          "sha256": "d83120087aeb0057c876b36f73cec4c55dc61aa016d1099bfc8083f46840ab7f",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/ea997814-8b86-445d-a58f-74f5b69c1d98/files/d4b0d780-e2fc-4469-901d-7db912485b45"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "As the TVA's Temporal Loom begins to unravel during Doomsday, Loki's branch-anchoring service (`loom_oracle.js`) sealed the sacred timeline's RSA-1024 master key inside `chronology.json`, emitting only masked temporal anchors alongside the encrypted vault. Unmask the anchors, factor the modulus, and decrypt the vault.\n",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "ea997814-8b86-445d-a58f-74f5b69c1d98",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "loki-s-temporal-cipher-ea9978",
+      "solveCount": 53,
+      "solved": true,
+      "tags": [],
+      "title": "Loki's Temporal Cipher"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "5224e15c-a133-458b-a1d6-fcb0be984f23",
+          "kind": "file",
+          "name": "Baxter.zip",
+          "sha256": "e33d7f1448633d1b5a5cceb352c0aac804cf81c86ff62ae6d2c6b23cb9ce8621",
+          "size": "1 KB",
+          "url": "/api/competitions/doomsday/challenges/395184ae-3614-498d-9bd1-3c85054660b4/files/5224e15c-a133-458b-a1d6-fcb0be984f23"
+        }
+      ],
+      "author": "Diavolo",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "During a Doomsday power surge in the Baxter Building, Reed Richards's multiverse bridge controller flushed its flash storage (`baxter_nand.img`) and unlinked an experimental schematic before shutting down. Recover the deleted schematic and extract the override code hidden inside it.\n",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "395184ae-3614-498d-9bd1-3c85054660b4",
+      "initialPoints": 500,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "shattered-blackbox-395184",
+      "solveCount": 44,
+      "solved": true,
+      "tags": [],
+      "title": "Shattered Blackbox"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "67155766-1c28-461e-af59-a549ce92f5b9",
+          "kind": "file",
+          "name": "boat of life.png",
+          "sha256": "72814e24e37083b0e63414eb1ed0d49a59622d1b00326f1a6e83bb6927522942",
+          "size": "2.3 MB",
+          "url": "/api/competitions/doomsday/challenges/1e654468-294c-4d45-85dc-78774d62a4da/files/67155766-1c28-461e-af59-a549ce92f5b9"
+        }
+      ],
+      "author": "Starlight",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "After the fall of the Avengers, Hawkeye discovers a mysterious photograph left behind during a secret mission.\n\nWith no metadata, timestamps, or coordinates, the image is the only clue to an abandoned operation.\n\nYour mission is to identify exactly where the photograph was taken.\n\n**One image. One final shot. No second chances.**\n\n## Objective\n\nDetermine the **exact real-world location** where the image was captured.\n\nSubmit the flag in the format:\n```flag format\nEXOQ{<island>_<lake>_<state>}\n```\n\n**Note:** Use underscores (`_`) instead of spaces in multi-word names. and Not Case Sensitive.\n\n**Hawk:** It is not AI & just pure skill of camera  ",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "hints": [
+        {
+          "id": "2f2f42db-5f72-4bea-a99c-d95d8c4a72e4",
+          "order": 1,
+          "cost": 50,
+          "unlocked": false
+        },
+        {
+          "id": "12e92716-4992-4153-9cfa-b1992f44d906",
+          "order": 2,
+          "cost": 100,
+          "unlocked": false
+        }
+      ],
+      "id": "1e654468-294c-4d45-85dc-78774d62a4da",
+      "initialPoints": 500,
+      "points": 440,
+      "scoringModel": "linear",
+      "slug": "drifting-silence-1e6544",
+      "solveCount": 7,
+      "solved": false,
+      "tags": [],
+      "title": "Drifting Silence"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "ccdd6f07-76c4-4e2f-9d56-1f4f026fa192",
+          "kind": "file",
+          "name": "FB.zip",
+          "sha256": "ac1f48146451c63fe2fd91992edb12fb0623fb4b5faea57bcee2f3ab2e1b790a",
+          "size": "606 KB",
+          "url": "/api/competitions/doomsday/challenges/7ca1509a-15fb-4eeb-87e0-a993dec606e0/files/ccdd6f07-76c4-4e2f-9d56-1f4f026fa192"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Misc",
+      "currentVersion": 1,
+      "description": "In the forgotten Hero of an ancient civilization, there exists a tale of creatures once blessed with the gift of flight. Their wings were stolen, scattered across the winds, and hidden in the folds of time itself.\n\nNow, only fragments remain - whispers of what once soared. Somewhere between the echoes and the dust, the truth lies waiting for those bold enough to seek it.\n\nCan you piece together what was lost and reclaim the wings?",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "7ca1509a-15fb-4eeb-87e0-a993dec606e0",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "lost-wings-7ca150",
+      "solveCount": 43,
+      "solved": true,
+      "tags": [],
+      "title": "Lost Wings"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "d60aeb1e-ed3c-4d40-a6ef-b1c8b088cf15",
+          "kind": "file",
+          "name": "Chall.zip",
+          "sha256": "84e9081c9d111b063e8095b5a51f5f10869878c79b3ec955bafc739267375c1b",
+          "size": "1.0 MB",
+          "url": "/api/competitions/doomsday/challenges/3202d5bc-9a02-455c-b1df-da1b67222518/files/d60aeb1e-ed3c-4d40-a6ef-b1c8b088cf15"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "An incursion between two worlds has destabilized the boundaries of reality.\n\nDuring the invasion, an unknown entity transmitted an encrypted sequence through an interdimensional communication gateway. The transmission contains a critical message capable of revealing the invaders' origin.\n\nThe gateway's security system relies on hundreds of supposedly random authentication tokens. However, only the upper bits of its internal state are ever exposed\u2014and something is still subtly wrong with its sequence generator.\n\n```\n.\\verify.exe <token>\n```\n\n**Remember:** Every sequence has a pattern. Even when half of it is hidden.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "3202d5bc-9a02-455c-b1df-da1b67222518",
+      "initialPoints": 500,
+      "points": 170,
+      "scoringModel": "linear",
+      "slug": "phantom-sequence-3202d5",
+      "solveCount": 34,
+      "solved": true,
+      "tags": [],
+      "title": "Phantom Sequence"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "55011aaf-3a95-4463-a8fa-5d7ab9cd69c7",
+          "kind": "file",
+          "name": "VIEW.png",
+          "sha256": "d2099f7d8c429cb327e58fc755eaf90645ffa72db458b4c5386ff646e92cfdef",
+          "size": "7.7 MB",
+          "url": "/api/competitions/doomsday/challenges/7188a29f-3e50-4784-9d44-414f5f7ef69e/files/55011aaf-3a95-4463-a8fa-5d7ab9cd69c7"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "The Squad heard some Christmas music !\n\nBut Who played it !!!!!\n\nBTW \"SANTA IS COMING FOR US WITH TREATS & GIFTS\"",
+      "difficulty": "EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "7188a29f-3e50-4784-9d44-414f5f7ef69e",
+      "initialPoints": 250,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "way-better-7188a2",
+      "solveCount": 19,
+      "solved": false,
+      "tags": [],
+      "title": "Way better"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "fd2c19d6-64c8-45da-8721-bcc214f451ec",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "7397a8659bc3425e6809423ac61f4e86c33f168ae5a3aad839805d8493173883",
+          "size": "3.7 MB",
+          "url": "/api/competitions/doomsday/challenges/06dde22b-e752-459f-b89d-8cdbfb78c057/files/fd2c19d6-64c8-45da-8721-bcc214f451ec"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Forensics",
+      "currentVersion": 1,
+      "description": "On August 15th, 2026, a Doombot implant went quiet on `EXO-SRV-01` just before containment. Inside the\nhost, it had been counting down to one date: **Christmas Day**, 132 days away.\n\nResponders kept only two things: a packet capture from the final minutes and a kernel RAM snapshot taken as\nthe host went down. Nothing on the wire looks like a secret. Nothing in memory is labelled.\n\nThe implant sealed its last log in a vault before it stopped. Open it before the count reaches zero.",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "06dde22b-e752-459f-b89d-8cdbfb78c057",
+      "initialPoints": 500,
+      "points": 380,
+      "scoringModel": "linear",
+      "slug": "silent-clock-06dde2",
+      "solveCount": 13,
+      "solved": false,
+      "tags": [],
+      "title": "Silent Clock"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "0bdb351f-d3c8-4ce2-969b-e69b94d9ae94",
+          "kind": "file",
+          "name": "chall.zip",
+          "sha256": "5946bb013ab4573b72b0e8262bf3a64e3cfb04262e1e3d0df20a1853e700e6a3",
+          "size": "2 KB",
+          "url": "/api/competitions/doomsday/challenges/0bf5f878-5c6c-4bc2-a855-3a41168f8a30/files/0bdb351f-d3c8-4ce2-969b-e69b94d9ae94"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "Crypto",
+      "currentVersion": 1,
+      "description": "During Doomsday's assault, Loki's spear disappeared. A damaged recovery beacon\nlater emitted a sealed payload and fragments of its calibration log.\n\n`Four enchantments protect the records !!!!.` ",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "0bf5f878-5c6c-4bc2-a855-3a41168f8a30",
+      "initialPoints": 500,
+      "points": 220,
+      "scoringModel": "linear",
+      "slug": "loki-s-spear-0bf5f8",
+      "solveCount": 29,
+      "solved": true,
+      "tags": [],
+      "title": "Loki's Spear"
+    },
+    {
+      "active": true,
+      "author": "Spirit",
+      "category": "Misc",
+      "currentVersion": 1,
+      "description": "Hackers have breached the High Tech Tower and stolen classified information, leaving it hidden in plain sight for everyone to see.\n\nBut only the truly elite will know where to look.\n\n**Remember, it's hidden in plain sight.**  \n\u2014 Dot Dev",
+      "difficulty": "VERY_EASY",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "546a6e7b-3d0a-4107-b797-4309adc8a620",
+      "initialPoints": 100,
+      "points": 100,
+      "scoringModel": "linear",
+      "slug": "insanity-546a6e",
+      "solveCount": 14,
+      "solved": false,
+      "tags": [],
+      "title": "Insanity"
+    },
+    {
+      "active": true,
+      "attachments": [
+        {
+          "id": "af49b8c8-a0b5-4a46-8feb-23a93b740939",
+          "kind": "file",
+          "name": "405.png",
+          "sha256": "4561bbdccf4b84150b2c29af81c6eef22d95b79153e22e0e0e686dad7ee36bfb",
+          "size": "126 KB",
+          "url": "/api/competitions/doomsday/challenges/44ed0104-b96c-44ce-91b4-a8f54223a58f/files/af49b8c8-a0b5-4a46-8feb-23a93b740939"
+        }
+      ],
+      "author": "D@m0n",
+      "category": "OSINT",
+      "currentVersion": 1,
+      "description": "Christmas Eve is near. Yet, something has gone terribly wrong.\n\nDeep within a server farm, a surveillance camera captures an unexpected visitor. Doctor Doom has intercepted the footage, but its origins remain a mystery.\n\nWho is behind this incident? Where did it all begin?\n\nDoom wants answers. Follow the trail.\n\n**Flag Format:** `EXOQ{Author_YYYY_Broadcaster}`",
+      "difficulty": "MEDIUM",
+      "difficultyLabel": "",
+      "hasInstance": false,
+      "id": "44ed0104-b96c-44ce-91b4-a8f54223a58f",
+      "initialPoints": 500,
+      "points": 300,
+      "scoringModel": "linear",
+      "slug": "not-allowed-44ed01",
+      "solveCount": 21,
+      "solved": true,
+      "tags": [],
+      "title": "NOT ALLOWED"
+    }
+  ],
+  "cheatDetectionEnabled": false,
+  "competitionType": "individual",
+  "createdAt": "2026-12-02T03:39:16.971934Z",
+  "customThemeAccess": false,
+  "dataExportEnabled": false,
+  "description": "",
+  "dynamicScoring": true,
+  "emailVerified": false,
+  "endTime": "2027-01-02T14:30:00Z",
+  "faviconUrl": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ2ZJOeZ7RHSG61imDx7xCmLM3i6fJ9ZcwEaB39y_MHtGW2z2wOj1ZFdz4&s=10",
+  "flagFormat": "EXOQ",
+  "id": "aa4024a9-7dc2-44db-89ad-7abc415ca195",
+  "ipRestrictionEnabled": false,
+  "isPaused": false,
+  "isPremium": true,
+  "isRegistered": true,
+  "mailServiceEnabled": false,
+  "maintenanceMessage": "",
+  "maintenanceMode": false,
+  "maintenanceStartedAt": null,
+  "participationType": "individual",
+  "pauseReason": "",
+  "pausedAt": null,
+  "primaryDomain": "doomsday.comp.exoquest.dev",
+  "registrationTokenRequired": false,
+  "requiresApproval": false,
+  "rules": "# DOOMSDAY PROTOCOL CTF \u2013 RULES & REGULATIONS\n\n**Event Duration:** December 2, 2026 \u2013 January 2, 2027  \n**Platform:** ExoQuest  \n**Participation:** Individual\n\n## 1. Applicability of Rules\n\nThese Rules & Regulations are specific to the Doomsday Protocol CTF event hosted on ExoQuest. They are additional to the existing ExoQuest Website Terms & Conditions, Privacy Policy, and other applicable platform policies.\n\nAll participants must comply with both the existing ExoQuest Terms & Conditions and the event-specific rules mentioned in this document. Participation in the event indicates acceptance of these rules.\n\nThe existing ExoQuest Website Terms & Conditions will remain in effect throughout the event. These event-specific rules establish additional requirements for participation in Doomsday Protocol CTF.\n\n## 2. Event Overview\n\nDoomsday Protocol CTF is a month-long cybersecurity challenge event conducted on the ExoQuest platform from December 2, 2026, to January 2, 2027.\n\nThe event is organized to evaluate the platform's functionality, performance, reliability, scalability, user engagement, and overall operational efficiency through real participant activity.\n\nParticipants are expected to solve challenges, explore the platform, and provide a realistic usage environment that helps the team evaluate and improve ExoQuest.\n\n## 3. Event Structure\n\nThe event consists of two separate challenge sections:\n\n### A. Daily Competition Challenges\n\n- New competition challenges will generally be released daily.\n- Normally, two challenges will be released per day.\n- On one designated day each week, four challenges will be released.\n- All competition challenges will be part of the same event.\n- Participants' scores will be recorded on a dedicated Doomsday Protocol CTF leaderboard.\n- Participants can solve the available competition challenges during the event period.\n\n### B. Practice Challenges\n\n- A separate collection of practice challenges will be available under the Challenges section of ExoQuest.\n- New practice challenges may be added periodically throughout the event.\n- These challenges will remain available for participants to solve at their convenience, subject to platform availability.\n- Practice challenges are separate from the daily competition challenges.\n- Solving practice challenges will contribute to the platform's global leaderboard, XP, and participant profile according to the platform's scoring system.\n\n## 4. Individual Participation\n\n- Doomsday Protocol CTF is strictly an individual participation event.\n- Each participant must register and participate using their own ExoQuest account.\n- One account per participant is permitted.\n- Sharing accounts, credentials, or submissions with other participants is not permitted.\n- Team participation and combined team scoring are not applicable to this event.\n- Each participant is responsible for maintaining the security of their account.\n\n## 5. Challenge Submissions and Scoring\n\n- Participants must submit the correct flags through the designated submission interface on the platform.\n- Scores will be calculated based on the challenge configuration and scoring system established by the organizers.\n- The dedicated competition leaderboard will reflect participants' performance in the event's competition challenges.\n- Practice challenge scores will be reflected separately through the platform's global leaderboard and profile system.\n- Participants must not manipulate scores, submissions, or leaderboard data.\n- The organizers reserve the right to review suspicious submissions and make necessary scoring adjustments.\n\n## 6. Fair Participation and Responsible Conduct\n\nAll participants are expected to maintain fair and responsible conduct throughout the event.\n\nParticipants must not:\n\n- Attempt to manipulate the competition leaderboard, scores, or challenge results.\n- Exploit platform functionality in ways that disrupt other participants' activities.\n- Interfere with other users' accounts, submissions, or challenge environments.\n- Access, modify, or interfere with data belonging to other participants.\n- Disrupt the availability, performance, or normal operation of the ExoQuest platform.\n- Misuse any platform feature or service for activities unrelated to the intended event.\n\nParticipants must use the platform responsibly and respect the experience of other users.\n\n## 7. Bug Reporting and Vulnerability Disclosure\n\nDoomsday Protocol CTF is also intended to help identify technical issues and improve the ExoQuest platform.\n\nParticipants who discover bugs, vulnerabilities, security weaknesses, or unexpected platform behavior must:\n\n- Report the issue directly and privately to the ExoQuest team through the designated reporting channel.\n- Provide sufficient information to help the team understand and reproduce the issue.\n- Avoid publicly disclosing, publishing, posting, or distributing details of the issue through any platform or medium.\n- Not share screenshots, proof-of-concept material, technical details, or vulnerability information publicly without prior written permission from the ExoQuest team.\n- Avoid accessing, modifying, or extracting data beyond what is necessary to demonstrate the reported issue.\n\nAll discovered issues must be reported responsibly and privately to the ExoQuest team.\n\n## 8. Platform Usage and Testing\n\nThe event will help the ExoQuest team evaluate the platform under real-world usage conditions.\n\nDuring the event, the platform may collect and analyze relevant operational and usage metrics, subject to the existing Privacy Policy and applicable laws.\n\nThese metrics may include:\n\n- Participant activity and engagement.\n- Challenge attempts and completion rates.\n- Platform performance and response times.\n- Challenge environment and lab usage.\n- Resource consumption and cloud infrastructure usage.\n- Error rates, service interruptions, and technical failures.\n- Platform scalability, reliability, and operational costs.\n\nThis information will be used to understand platform usage, identify technical improvements, evaluate infrastructure requirements, and support future development and operational planning.\n\nPersonal information will be handled in accordance with the existing ExoQuest Privacy Policy.\n\n## 9. Recognition and Acknowledgement\n\nThe organizers may recognize selected participants based on their performance, participation, contribution, and overall involvement during the event.\n\nAny recognition, certificates, rewards, or other acknowledgements will be communicated separately through official event announcements.\n\nParticipation does not guarantee any particular reward or recognition.\n\n## 10. Disqualification and Account Restrictions\n\nThe ExoQuest team reserves the right to investigate activities that may violate these event rules or the existing platform policies.\n\nDepending on the severity of the violation, the organizers may:\n\n- Remove invalid challenge submissions.\n- Adjust or invalidate scores.\n- Remove participants from the event leaderboard.\n- Restrict access to specific challenges or platform features.\n- Suspend or disqualify participant accounts.\n- Take any other reasonable action necessary to protect the event and platform.\n\nDecisions regarding rule violations and event participation will be made by the organizers.\n\n## 11. Event Schedule and Modifications\n\nThe organizers reserve the right to modify the event schedule, challenge release timings, challenge availability, or event structure when necessary.\n\nChanges may be made due to technical issues, maintenance, operational requirements, or other unforeseen circumstances.\n\nAny significant updates will be communicated through official ExoQuest communication channels.\n\n## 12. Platform Availability\n\nThe event will be conducted through the ExoQuest platform. Participants are expected to use the platform during the announced event period.\n\nTemporary interruptions, maintenance, server issues, network failures, or other technical problems may affect platform availability.\n\nThe organizers will make reasonable efforts to maintain platform availability and address reported technical issues. However, uninterrupted access cannot be guaranteed.\n\n## 13. Limitation of Responsibility\n\nParticipants are responsible for their own participation, account security, submissions, and activities on the platform.\n\nThe organizers will not be responsible for issues arising from participant-side network failures, device problems, incorrect submissions, or failure to follow the announced event instructions.\n\nTo the extent permitted by applicable law, the organizers shall not be liable for indirect losses or disruptions arising from temporary platform unavailability or unforeseen technical issues.\n\nNothing in these rules excludes any responsibility that cannot legally be excluded under applicable law.\n\n## 14. Communication and Official Updates\n\nParticipants are responsible for checking official ExoQuest communication channels for event announcements, challenge updates, schedule changes, and important notifications.\n\nAny clarification regarding event rules, participation, challenge issues, or technical problems should be directed to the official ExoQuest team.\n\nOnly announcements made through official communication channels should be treated as authoritative event updates.\n\n## 15. Changes to Event Rules\n\nThe organizers reserve the right to update, modify, or revise these Rules & Regulations when necessary.\n\nAny revised version will be published through the official event or ExoQuest platform channels. Participants are expected to follow the latest published version.\n\n",
+  "scoreboardAnonymous": false,
+  "scoreboardColumns": [
+    "solves",
+    "lastSolve",
+    "team"
+  ],
+  "scoreboardFrozen": false,
+  "scoreboardVisibility": "public",
+  "slug": "doomsday",
+  "startTime": "2026-12-02T05:00:00Z",
+  "status": "active",
+  "tags": [
+    "CTF",
+    "individual"
+  ],
+  "teamBased": false,
+  "teamMaxSize": 1,
+  "teamMinSize": 1,
+  "teamSize": 1,
+  "title": "DoomsDay CTF",
+  "tokenExpiresAt": "0001-01-01T00:00:00Z",
+  "totalChallenges": 36,
+  "totalParticipants": 241,
+  "totalSolves": 1655,
+  "totalTeams": 0,
+  "updatedAt": "2026-12-08T08:58:59.054485Z",
+  "webhookEnabled": false
+}

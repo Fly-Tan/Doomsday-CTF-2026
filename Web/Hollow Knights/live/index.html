@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hollow Knight</title>
+  <link rel="stylesheet" href="style.css">
+  <!-- Google Fonts for gorgeous typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700;900&family=Outfit:wght@300;400;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Ambient background glow particles -->
+  <div class="ambient-glow"></div>
+
+  <div id="game-container">
+    <!-- Game Canvas -->
+    <canvas id="gameCanvas" width="960" height="540"></canvas>
+
+    <!-- Sleek HUD overlay -->
+    <div id="hud" class="hidden">
+      <div class="hud-top-left">
+        <!-- SOUL Vessel -->
+        <div class="soul-vessel">
+          <div class="soul-fill" id="soulFill"></div>
+          <div class="soul-glow"></div>
+        </div>
+        <!-- Health Masks -->
+        <div class="masks-container" id="masksContainer">
+          <!-- Masks will be generated dynamically by JS -->
+        </div>
+      </div>
+      
+      <!-- Current Room / Area name card -->
+      <div id="area-card" class="area-card">
+        <div class="area-title" id="areaTitle">THE FORGOTTEN PATHS</div>
+        <div class="area-subtitle">ROOM 1</div>
+      </div>
+
+      <!-- Boss Health Bar -->
+      <div id="boss-hud" class="hidden">
+        <div class="boss-name" id="bossName">THE RADIANCE</div>
+        <div class="boss-hp-container">
+          <div class="boss-hp-bar-bg"></div>
+          <div class="boss-hp-bar-catchup" id="bossHpCatchup"></div>
+          <div class="boss-hp-bar-fill" id="bossHpFill"></div>
+        </div>
+      </div>
+
+      <!-- On-screen hints/instructions -->
+      <div id="game-hint" class="game-hint"></div>
+    </div>
+
+    <!-- Start Screen Overlay -->
+    <div id="start-screen" class="overlay">
+      <div class="void-particles" id="void-particles"></div>
+      <div class="menu-card menu-card-appear">
+        <div class="void-logo">
+          <h1 class="title-primary title-anim">HOLLOW KNIGHT'S LAND</h1>
+          <div class="title-divider divider-anim"></div>
+          <h2 class="title-secondary subtitle-anim">PATH OF THE KNIGHT</h2>
+        </div>
+        <p class="tagline tagline-anim">CTF CHALLENGE</p>
+        
+        <button id="start-btn" class="btn btn-primary btn-anim">ENTER THE VOID</button>
+        
+        <div class="controls-guide controls-anim">
+          <h3>CONTROLS</h3>
+          <div class="controls-grid">
+            <div class="control-row"><span>Move</span><strong>A / D <span class="dim">or</span> ← / →</strong></div>
+            <div class="control-row"><span>Jump / Wall Jump</span><strong>SPACE <span class="dim">or</span> W</strong></div>
+            <div class="control-row"><span>Dash (Air/Ground)</span><strong>K <span class="dim">or</span> L-SHIFT</strong></div>
+            <div class="control-row"><span>Nail Attack</span><strong>J <span class="dim">or</span> Z <span class="dim">(Hold directions to aim)</span></strong></div>
+            <div class="control-row"><span>Focus (Heal using SOUL)</span><strong>L <span class="dim">or</span> X <span class="dim">(Hold still)</span></strong></div>
+          </div>
+          <p class="pro-tip">💡 <strong>PRO-TIP:</strong> Attack downwards (pogo) on spikes or enemies to bounce off them!</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Game Over Screen Overlay -->
+    <div id="game-over-screen" class="overlay hidden">
+      <div class="menu-card death-card">
+        <h2 class="death-title">SHADOWS RECLAIM YOU</h2>
+        <div class="title-divider red"></div>
+        <p class="death-quote" id="deathQuote">"No cost too great..."</p>
+        <button id="restart-btn" class="btn btn-danger">RESPAWN</button>
+      </div>
+    </div>
+
+    <!-- Victory Screen Overlay (CTF Reward) -->
+    <div id="victory-screen" class="overlay hidden">
+      <div class="menu-card victory-card">
+        <div class="crown-icon">👑</div>
+        <h2 class="victory-title">VOID CONQUERED</h2>
+        <div class="title-divider gold"></div>
+        <p class="victory-msg">You have vanquished The Radiance and navigated the Path of Pain. Here is your flag:</p>
+        
+        <div class="game-stats">
+          <div class="stat-row">
+            <span class="stat-label">Boss Defeated</span>
+            <span class="stat-value" id="statBoss">—</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Pogo Count</span>
+            <span class="stat-value" id="statPogo">—</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Rooms Cleared</span>
+            <span class="stat-value" id="statRooms">—</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Current HP</span>
+            <span class="stat-value" id="statHP">—</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Soul Meter</span>
+            <span class="stat-value" id="statSoul">—</span>
+          </div>
+          <div class="stat-row">
+            <span class="stat-label">Game State</span>
+            <span class="stat-value" id="statState">—</span>
+          </div>
+        </div>
+
+        <div class="flag-container">
+          <span class="flag-text" id="flagText">expX{...}</span>
+          <button id="copy-btn" class="btn-copy" title="Copy flag">Copy</button>
+        </div>
+        <div class="copied-notice" id="copiedNotice">Copied to clipboard!</div>
+        
+        <button id="play-again-btn" class="btn btn-gold">PLAY AGAIN</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="sound.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
